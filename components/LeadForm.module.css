@@ -13,7 +13,8 @@
 .error::before { content: "Error: "; }
 .summary, .result { border: 2px solid var(--color-accent); border-radius: var(--radius); padding: var(--space-3) var(--space-4); max-width: 40rem; }
 .summary h3, .result h3 { margin-top: 0; }
-.summary:focus, .result:focus { outline: var(--focus-w) solid var(--color-focus); outline-offset: 2px; }
+.summary:focus, .result:focus { outline: var(--focus-w) solid var(--color-focus); outline-offset: -2px; }
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .row { display: flex; gap: var(--space-3); flex-wrap: wrap; align-items: center; }
+.row a { display: inline-flex; align-items: center; min-height: var(--touch); }
 .btn { min-height: var(--touch); }

@@ -1,6 +1,6 @@
 .footer { border-top: var(--rule-w) solid var(--color-rule); padding-block: var(--space-5); background: var(--color-bg-alt); font-size: var(--fs-sm); }
 .grid { display: grid; gap: var(--space-4); }
 .brand { font-weight: 700; font-size: var(--fs-lead); margin-bottom: var(--space-2); }
-.links { list-style: none; margin: 0; padding: 0; max-width: none; columns: 2; }
+.links { list-style: none; margin: 0; padding: 0; max-width: none; display: grid; grid-template-columns: repeat(2, 1fr); column-gap: var(--space-3); }
 .links a { display: inline-flex; align-items: center; min-height: var(--touch); }
-@media (min-width: 48rem) { .grid { grid-template-columns: 1fr 1fr; } .links { columns: 3; } }
+@media (min-width: 48rem) { .grid { grid-template-columns: 1fr 1fr; } .links { grid-template-columns: repeat(3, 1fr); } }

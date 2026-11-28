@@ -37,3 +37,4 @@ a:hover { color: var(--color-accent-strong); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+main:focus { outline: none; }
