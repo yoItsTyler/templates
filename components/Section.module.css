@@ -1,0 +1,3 @@
+.section { padding-block: var(--space-5); border-bottom: var(--rule-w) solid var(--color-rule); }
+.alt { background: var(--color-bg-alt); }
+@media (min-width: 48rem) { .section { padding-block: var(--space-6); } }

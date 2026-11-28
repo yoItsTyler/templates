@@ -1,0 +1,6 @@
+.cards, .steps { list-style: none; padding: 0; margin: 0 0 var(--space-4); max-width: none; display: grid; gap: var(--space-4); }
+.card, .steps li { border-top: var(--rule-w) solid var(--color-rule); padding-top: var(--space-3); }
+.steps { counter-reset: step; }
+.steps li { counter-increment: step; }
+.steps h3::before { content: counter(step) ". "; color: var(--color-muted); }
+@media (min-width: 48rem) { .cards, .steps { grid-template-columns: repeat(3, 1fr); } }
