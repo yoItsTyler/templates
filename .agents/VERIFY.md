@@ -21,3 +21,10 @@ Each is also written as `[VERIFY: ...]` in the page or data file that uses it. `
 - Dedicated capacity availability and start lead time.
 - Project tracking tool; standard update cadence.
 - Louisville: in-person meeting location; industries to name publicly; whether Quinn Fessler is still co-founder.
+
+## Leads and trust (P2b)
+
+- Public contact email address for the `/contact` fallback and Calendly section (`components/LeadForm.tsx`, `app/contact/page.tsx`).
+- Privacy: how long enquiries are retained, and the privacy contact email (`app/privacy/page.tsx`).
+- About: is Quinn Fessler still a co-founder (`app/about/page.tsx`).
+- Firebase web app config (`NEXT_PUBLIC_FIREBASE_*`) for the real project, and deploying `firestore.rules` (not done; no real project touched).
