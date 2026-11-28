@@ -56,9 +56,9 @@ export default function Home() {
         <FactsTable
           caption="Engagement models and indicative pricing"
           rows={[
-            { label: "Discovery sprint", value: "Fixed fee [VERIFY: discovery sprint price]" },
-            { label: "Build", value: "Project range [VERIFY: typical build price range]" },
-            { label: "Care plan", value: "Monthly [VERIFY: care plan monthly price]" },
+            { label: "Discovery sprint", value: "$5,000 fixed fee, 2 weeks, credited toward the build" },
+            { label: "Build", value: "Typically $25,000 to $150,000, depending on the project" },
+            { label: "Care plan", value: "From $1,500 per month" },
           ]}
         />
         <p><Link href="/pricing">How much does custom software cost?</Link></p>

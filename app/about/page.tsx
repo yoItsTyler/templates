@@ -13,12 +13,12 @@ export default function Page() {
       <JsonLd data={pageJsonLd("/about")} />
       <PageHeader
         path="/about"
-        answer="Lune Vista is a software studio based in Louisville, Kentucky, founded by Tyler Samuelson and Quinn Fessler [VERIFY: is Quinn still a co-founder], who both studied Computer Information Systems at the University of Louisville. We build custom SaaS and business software for US companies."
+        answer="Lune Vista is a software studio based in Louisville, Kentucky, founded by Tyler Samuelson and Quinn Fessler, who both studied Computer Information Systems at the University of Louisville. We build custom SaaS and business software for US companies."
       />
       <Section id="founders" title="Who we are">
         <ul>
           <li><strong>Tyler Samuelson</strong>, co-founder. Studied Computer Information Systems at the University of Louisville.</li>
-          <li><strong>Quinn Fessler</strong> [VERIFY: is Quinn still a co-founder], co-founder. Studied Computer Information Systems at the University of Louisville.</li>
+          <li><strong>Quinn Fessler</strong>, co-founder. Studied Computer Information Systems at the University of Louisville.</li>
         </ul>
         <p>We work in TypeScript, React, Next.js, Node.js and Firebase / Google Cloud, and serve clients across the United States from Louisville.</p>
       </Section>

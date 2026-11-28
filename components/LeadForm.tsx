@@ -9,14 +9,11 @@ import s from "./LeadForm.module.css";
 type Errors = Partial<Record<string, string>>;
 type Status = "idle" | "sending" | "done" | "failed";
 
-const EMAIL_FALLBACK = "[VERIFY: public contact email address]";
-
 function Fallback({ intro }: { intro: string }) {
   return (
     <div className={s.result}>
       <p>{intro}</p>
       <p><a className="btn" href={CALENDLY_URL}>Book a call</a></p>
-      <p>Or email us at {EMAIL_FALLBACK}.</p>
     </div>
   );
 }

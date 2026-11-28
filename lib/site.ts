@@ -1,4 +1,4 @@
-export const SITE_URL = "https://lunevista.com"; // [VERIFY: domain still owned and pointed at Firebase]
+export const SITE_URL = "https://lunevista.com";
 export const SITE_NAME = "Lune Vista";
 export const CALENDLY_URL = "https://calendly.com/lunevista/consultation";
 

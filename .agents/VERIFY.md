@@ -1,30 +1,27 @@
-# Owner-verify items
+# Owner decisions (2026-11-28)
 
-Each is also written as `[VERIFY: ...]` in the page or data file that uses it. `npm run check:seo` prints the count.
+Applied to the site source. `npm run check:seo` reports `[VERIFY count: 0`.
 
-## Foundation (P1)
+- Co-founders: Tyler Samuelson and Quinn Fessler (both are `founder` Person nodes in Organization JSON-LD, name only).
+- No public email anywhere. Contact paths are the `/contact` form and Calendly (`CALENDLY_URL`). Privacy contact is the `/contact` form or booking a call.
+- Domain `https://lunevista.com` is owned and connected.
+- Enquiry retention: 24 months, then deleted.
+- Discovery sprint: $5,000 fixed fee, 2 weeks, 100% credited toward the build if the client proceeds.
+- Typical build prices: SaaS / MVP $40,000-$150,000; internal tools / custom business software $25,000-$100,000; websites for software companies $15,000-$40,000 (includes SEO/AEO setup). Final numbers come from discovery.
+- Care plans: from $1,500/month; higher tiers add developer hours, scoped in discovery (no hour counts stated). Unused hours do not roll over. Business-hours support (US Eastern), next-business-day response, no 24/7 on-call.
+- Dedicated team / fractional CTO: from $12,000/month; start date agreed during discovery, subject to availability.
+- Care plans and dedicated team: 3-month minimum, then 30 days' notice.
+- Payment: build phases invoiced by milestone at the start of each phase; code and IP transfer as each phase is paid.
+- Timelines (first release, after discovery): MVP 6-10 weeks; internal tool 4-8 weeks; website 4-6 weeks. Discovery to launch = 2-week discovery plus the build timeline.
+- AI data handling: client approves the provider before any data is sent; business/API tiers whose terms exclude training on client data; open-weight models in the client's own cloud for sensitive data.
+- Website content: lives in the code repository; edits go through us under a care plan; a headless CMS can be added, quoted in discovery.
+- Project tracking: shared project board plus a written weekly update.
+- Louisville: in person at the client's office in the Louisville area, video otherwise. No industries or clients named.
+- No `sameAs` social profiles.
 
-- Domain `https://lunevista.com` is still owned and pointed at Firebase Hosting (`lib/site.ts`).
-- Is Quinn Fessler still a co-founder? (Omitted from Organization JSON-LD until confirmed.)
-- Home page pricing teaser: discovery sprint fixed fee, typical build price range, care plan monthly price (`app/page.tsx`).
-- No `sameAs` social profiles in JSON-LD until profile URLs are verified.
-- Contact email, phone and street address: not published anywhere yet.
+# Still open before production
 
-## Content (P2a) — `content/pricing.ts`, `content/services.ts`
-
-- Prices: discovery sprint fee and length, typical build, MVP, internal tool, care plan monthly (and hours per tier), dedicated capacity monthly, website price range.
-- Typical timelines: MVP, internal tool, website, discovery-to-launch total, per-project-type (Louisville).
-- Terms: IP assignment in contract template; minimum term/notice for care plans and dedicated capacity; payment schedule and deposit; whether discovery fee is credited toward a build; whether unused care hours roll over.
-- Care plan tiers and inclusions; support hours, response times, any on-call commitment.
-- Approved AI providers and data handling terms for AI automation work.
-- Website content editing approach (repo vs CMS).
-- Dedicated capacity availability and start lead time.
-- Project tracking tool; standard update cadence.
-- Louisville: in-person meeting location; industries to name publicly; whether Quinn Fessler is still co-founder.
-
-## Leads and trust (P2b)
-
-- Public contact email address for the `/contact` fallback and Calendly section (`components/LeadForm.tsx`, `app/contact/page.tsx`).
-- Privacy: how long enquiries are retained, and the privacy contact email (`app/privacy/page.tsx`).
-- About: is Quinn Fessler still a co-founder (`app/about/page.tsx`).
-- Firebase web app config (`NEXT_PUBLIC_FIREBASE_*`) for the real project, and deploying `firestore.rules` (not done; no real project touched).
+- Real Firebase web config at build time (`NEXT_PUBLIC_FIREBASE_*`).
+- Deploy `firestore.rules`.
+- Confirm Firestore is enabled on `lune-vista`.
+- Connect GA4 property access.

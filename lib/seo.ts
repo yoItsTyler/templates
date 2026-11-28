@@ -38,7 +38,7 @@ const organization = {
   description: "Louisville, Kentucky software studio building custom SaaS products and business software for US companies.",
   address: { "@type": "PostalAddress", addressLocality: "Louisville", addressRegion: "KY", addressCountry: "US" },
   areaServed: { "@type": "Country", name: "United States" },
-  founder: [{ "@type": "Person", name: "Tyler Samuelson" }], // Quinn Fessler omitted until [VERIFY: is Quinn still a co-founder]
+  founder: [{ "@type": "Person", name: "Tyler Samuelson" }, { "@type": "Person", name: "Quinn Fessler" }],
 };
 
 const website = { "@type": "WebSite", "@id": SITE_ID, url: `${SITE_URL}/`, name: SITE_NAME, publisher: { "@id": ORG_ID } };

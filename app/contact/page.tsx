@@ -20,7 +20,6 @@ export default function Page() {
       </Section>
       <Section id="book" title="Prefer to talk first?" alt>
         <p>Pick a time on our calendar: <a href={CALENDLY_URL}>book a consultation</a>. Calendly handles the booking, and its privacy terms apply on its pages.</p>
-        <p>Email: [VERIFY: public contact email address]</p>
       </Section>
     </>
   );

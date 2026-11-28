@@ -27,7 +27,7 @@ export default function Page() {
         <p>Booking a call takes you to <a href={CALENDLY_URL}>Calendly</a>, which collects the details you enter there under its own privacy policy.</p>
       </Section>
       <Section id="retention" title="Retention and your requests">
-        <p>Retention period: [VERIFY: how long enquiries are kept]. To ask us to access or delete your enquiry, contact [VERIFY: privacy contact email address] from the address you used.</p>
+        <p>We keep enquiries for 24 months, then delete them. To ask us to access or delete your enquiry, use the <a href="/contact">contact form</a> or book a call, and tell us the name and work email you used.</p>
       </Section>
     </>
   );
