@@ -7,14 +7,18 @@
     "build": "next build",
     "lint": "eslint .",
     "test": "vitest run",
-    "check:seo": "node scripts/check-seo.mjs"
+    "check:seo": "node scripts/check-seo.mjs",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-lunevista \"vitest run --config vitest.rules.config.mts\""
   },
   "dependencies": {
+    "firebase": "^13.4.0",
     "next": "^16.4.6",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

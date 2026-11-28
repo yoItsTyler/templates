@@ -3,32 +3,116 @@
     "public": "out",
     "cleanUrls": true,
     "trailingSlash": false,
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
     "redirects": [
-      { "source": "/web", "destination": "/services/websites", "type": 301 },
-      { "source": "/specs", "destination": "/services/websites", "type": 301 },
-      { "source": "/web-plans", "destination": "/pricing", "type": 301 },
-      { "source": "/plan/**", "destination": "/pricing", "type": 301 },
-      { "source": "/branding", "destination": "/services", "type": 301 },
-      { "source": "/branding-plans", "destination": "/services", "type": 301 },
-      { "source": "/branding-plan/**", "destination": "/services", "type": 301 },
-      { "source": "/logo-design", "destination": "/services", "type": 301 },
-      { "source": "/marketing", "destination": "/services", "type": 301 },
-      { "source": "/request", "destination": "/contact", "type": 301 },
-      { "source": "/request/**", "destination": "/contact", "type": 301 }
+      {
+        "source": "/web",
+        "destination": "/services/websites",
+        "type": 301
+      },
+      {
+        "source": "/specs",
+        "destination": "/services/websites",
+        "type": 301
+      },
+      {
+        "source": "/web-plans",
+        "destination": "/pricing",
+        "type": 301
+      },
+      {
+        "source": "/plan/**",
+        "destination": "/pricing",
+        "type": 301
+      },
+      {
+        "source": "/branding",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/branding-plans",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/branding-plan/**",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/logo-design",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/marketing",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/request",
+        "destination": "/contact",
+        "type": 301
+      },
+      {
+        "source": "/request/**",
+        "destination": "/contact",
+        "type": 301
+      }
     ],
     "headers": [
-      { "source": "/_next/static/**", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+      {
+        "source": "/_next/static/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
       {
         "source": "**",
         "headers": [
-          { "key": "X-Content-Type-Options", "value": "nosniff" },
-          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-          { "key": "X-Frame-Options", "value": "DENY" },
-          { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
-          { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          }
         ]
       }
     ]
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": false
+    },
+    "singleProjectMode": true
   }
 }
