@@ -238,7 +238,7 @@ export const pages: Record<string, PageContent> = {
   },
 
   "/services/websites": {
-    answer: `Lune Vista builds fast, accessible marketing websites for software companies, with technical SEO and answer-engine optimization built in. Pages are server-rendered HTML with structured data, so search engines and AI tools can read, understand and cite your company accurately.`,
+    answer: `Lune Vista builds fast, accessible marketing websites for software companies, with technical SEO and answer-engine optimization built in. Pages are server-rendered HTML with matching structured data, so search engines and AI tools can read, understand and cite what your company does accurately.`,
     factsCaption: "Websites at a glance",
     facts: [
       { label: "What it is", value: "A marketing site engineered for speed, accessibility and discoverability" },
@@ -359,7 +359,7 @@ export const pages: Record<string, PageContent> = {
   },
 
   "/locations/louisville": {
-    answer: `Lune Vista is a custom software studio based in Louisville, Kentucky. We build SaaS products, internal tools and integrations for Louisville businesses and for clients across the United States, working remotely by default with in-person meetings available locally.`,
+    answer: `Lune Vista is a custom software studio based in Louisville, Kentucky. We design and build SaaS products, internal tools and integrations for Louisville businesses and for clients across the United States, working remotely by default with in-person meetings available for Louisville-area clients.`,
     factsCaption: "Louisville at a glance",
     facts: [
       { label: "Based in", value: "Louisville, Kentucky" },
